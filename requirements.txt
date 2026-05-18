@@ -3,8 +3,5 @@ opencv-python
 numpy
 matplotlib
 scikit-learn
-
 pandas
-opencv-python==4.9.0.80
 mediapipe
-numpy==1.26.4
