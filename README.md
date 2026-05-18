@@ -1,4 +1,4 @@
-# 😊 Facial Expression Predictor
+# Facial Expression Predictor
 
 [![Python Version](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/downloads/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange.svg)](https://tensorflow.org)
@@ -6,8 +6,7 @@
 
 A lightweight, real-time Facial Expression Predictor built with **TensorFlow/Keras** and **OpenCV**. Currently, the model is trained to accurately distinguish between a *Smiling* and *Not Smiling* face using a live webcam feed. 
 
-## 📸 Demo
-*(Consider adding a GIF or screenshot of the webcam app running here!)*
+
 
 ## 🌟 Features
 - **Real-Time Inference:** Uses OpenCV to capture live webcam feed and perform predictions on the fly.
